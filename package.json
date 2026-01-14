@@ -1,0 +1,23 @@
+{
+  "name": "com.gamenator.modifiers",
+  "displayName": "Modifier System",
+  "version": "1.0.0",
+  "unity": "2021.3",
+  "description": "Data-driven modifier framework for Unity with buffs, effects, and optional Fusion networking.",
+  "author": {
+    "name": "Vitalii Novosad",
+    "url": "https://github.com/v17alya"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "com.unity.addressables": "1.21.21"
+  },
+  "keywords": [
+    "modifiers",
+    "buffs",
+    "effects",
+    "addressables",
+    "fusion",
+    "gameplay"
+  ]
+}
